@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/RecallFunnelScene/1413587047_1813202329_223132457.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/RecallFunnelScene/3774694069_3031182379_271873358.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/RecallFunnelScene/3774694069_4183850577_2977452611.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/RecallFunnelScene/3774694069_3106951780_15188694.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/RecallFunnelScene/3774694069_1640277364_1102365274.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/RecallFunnelScene/3774694069_1579154523_897514848.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/RecallFunnelScene/3774694069_95173422_3516683966.mp4'

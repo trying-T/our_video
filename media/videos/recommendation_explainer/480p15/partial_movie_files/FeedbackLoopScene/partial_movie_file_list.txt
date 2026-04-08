@@ -1,0 +1,12 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/1413587047_3598630279_223132457.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/3774694069_2092533949_945279552.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/3774694069_2619588002_1763225578.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/3774694069_421123766_1971092226.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/3774694069_3196644229_3364815931.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/3774694069_3898132016_955932915.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/3774694069_3181732615_3789618100.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/3774694069_3405815292_3153023754.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/3774694069_4175375717_2853439769.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/3774694069_943373896_4040404024.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/FeedbackLoopScene/3774694069_95173422_703540591.mp4'

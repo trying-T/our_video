@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/ReRankingScene/1413587047_3740155557_223132457.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/ReRankingScene/3774694069_186226481_4091916764.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/ReRankingScene/3774694069_1106262983_1078476501.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/ReRankingScene/3774694069_3893550672_204345257.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/ReRankingScene/3774694069_3559449894_2007402138.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/ReRankingScene/3774694069_1530107510_1550251474.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/ReRankingScene/3774694069_95173422_1648250641.mp4'

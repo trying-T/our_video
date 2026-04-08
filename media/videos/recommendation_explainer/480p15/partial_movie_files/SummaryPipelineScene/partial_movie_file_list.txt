@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/SummaryPipelineScene/1413587047_1944006303_223132457.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/SummaryPipelineScene/3774694069_3898207657_3720714674.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/SummaryPipelineScene/3774694069_865286359_1447930281.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/SummaryPipelineScene/3774694069_2043204513_1038341374.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/SummaryPipelineScene/3774694069_2838777332_3544439129.mp4'
+file 'file:C:/Users/Lenovo/Desktop/微课2/media/videos/recommendation_explainer/480p15/partial_movie_files/SummaryPipelineScene/3774694069_95173422_885588072.mp4'
